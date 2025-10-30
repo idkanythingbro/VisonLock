@@ -1,0 +1,115 @@
+# ========================
+# OS & Editor files
+# ========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+__pycache__/
+.vscode/
+.idea/
+*.code-workspace
+
+# ========================
+# Python / FastAPI backend
+# ========================
+venv/
+env/
+.venv/
+visonxenv/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# Environment files
+.env
+.env.*
+*.env.local
+*.secret
+
+# Database / models / cache
+*.db
+*.sqlite3
+instance/
+app/ml_model/__pycache__/
+app/ml_model/__pycache__
+app/ml_model/*.npy
+app/ml_model/*.pkl
+app/ml_model/checkpoints/
+app/ml_model/saved_models/
+uploads/
+media/
+storage/
+__pycache__/
+
+# ========================
+# Node / React frontend
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.next/
+frontend/.parcel-cache/
+frontend/.turbo/
+frontend/yarn-error.log
+frontend/npm-debug.log
+frontend/pnpm-debug.log
+
+# React build artifacts
+frontend/build/
+frontend/coverage/
+frontend/.eslintcache
+frontend/.env
+frontend/.env.local
+
+# ========================
+# Logs & Reports
+# ========================
+*.log
+*.out
+*.err
+logs/
+coverage/
+coverage.xml
+htmlcov/
+
+# ========================
+# Temporary & cache
+# ========================
+*.cache
+.cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.dmypy.json
+.pytype/
+
+# ========================
+# OS generated files
+# ========================
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# ========================
+# Jupyter / notebooks (optional)
+# ========================
+*.ipynb_checkpoints
+
+# ========================
+# Backup / test artifacts
+# ========================
+test_outputs/
+tmp/
+temp/
